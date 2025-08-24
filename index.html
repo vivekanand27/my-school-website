@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4th Grade Learning Hub - Your Complete Educational Adventure!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>4th Grade Hub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#math" class="nav-link">Math Games</a></li>
+                <li><a href="#reading" class="nav-link">Reading</a></li>
+                <li><a href="#science" class="nav-link">Science</a></li>
+                <li><a href="#history" class="nav-link">History</a></li>
+                <li><a href="#art" class="nav-link">Art Studio</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz Master</a></li>
+                <li><a href="#olympiad" class="nav-link">Olympiad</a></li>
+                <li><a href="#homework" class="nav-link">Homework Helper</a></li>
+                <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Your Learning Adventure!</h1>
+            <p>Explore, learn, and have fun with exciting educational activities designed just for 4th graders!</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('math')">Start Learning</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('dashboard')">View Progress</button>
+                <button class="btn btn-primary" onclick="scrollToSection('quiz')">Take Quiz</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-elements">
+                <div class="element math">🔢</div>
+                <div class="element reading">📚</div>
+                <div class="element science">🔬</div>
+                <div class="element art">🎨</div>
+                <div class="element quiz">❓</div>
+                <div class="element olympiad">🏆</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Math Games Section -->
+    <section id="math" class="section">
+        <div class="container">
+            <h2><i class="fas fa-calculator"></i> Math Games Hub</h2>
+            <div class="games-grid">
+                <div class="game-card" onclick="startMathGame('addition')">
+                    <div class="game-icon">➕</div>
+                    <h3>Addition Adventure</h3>
+                    <p>Practice addition with fun challenges!</p>
+                </div>
+                <div class="game-card" onclick="startMathGame('multiplication')">
+                    <div class="game-icon">✖️</div>
+                    <h3>Multiplication Master</h3>
+                    <p>Learn times tables through games!</p>
+                </div>
+                <div class="game-card" onclick="startMathGame('fractions')">
+                    <div class="game-icon">🍕</div>
+                    <h3>Fraction Fun</h3>
+                    <p>Explore fractions with pizza!</p>
+                </div>
+                <div class="game-card" onclick="startMathGame('geometry')">
+                    <div class="game-icon">📐</div>
+                    <h3>Geometry Quest</h3>
+                    <p>Discover shapes and angles!</p>
+                </div>
+                <div class="game-card" onclick="startMathGame('subtraction')">
+                    <div class="game-icon">➖</div>
+                    <h3>Subtraction Safari</h3>
+                    <p>Master subtraction skills!</p>
+                </div>
+                <div class="game-card" onclick="startMathGame('division')">
+                    <div class="game-icon">➗</div>
+                    <h3>Division Discovery</h3>
+                    <p>Learn division concepts!</p>
+                </div>
+            </div>
+            <div id="math-game-area" class="game-area hidden">
+                <div class="game-header">
+                    <h3 id="game-title">Math Game</h3>
+                    <button class="close-btn" onclick="closeGame()">✕</button>
+                </div>
+                <div id="game-content"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reading Section -->
+    <section id="reading" class="section">
+        <div class="container">
+            <h2><i class="fas fa-book-open"></i> Reading Corner</h2>
+            <div class="reading-content">
+                <div class="story-section">
+                    <h3>Today's Story</h3>
+                    <div class="story-card">
+                        <h4>The Magic Library</h4>
+                        <p>Emma discovered a mysterious library where books came to life. Each story she read transported her to magical worlds filled with talking animals, brave knights, and wise wizards...</p>
+                        <button class="btn btn-primary" onclick="readFullStory()">Read Full Story</button>
+                    </div>
+                </div>
+                <div class="vocabulary-section">
+                    <h3>Word of the Day</h3>
+                    <div class="vocab-card">
+                        <h4>Magnificent</h4>
+                        <p><strong>Definition:</strong> Very beautiful, impressive, or grand</p>
+                        <p><strong>Example:</strong> The magnificent castle stood tall on the hill.</p>
+                        <button class="btn btn-secondary" onclick="practiceVocabulary()">Practice</button>
+                    </div>
+                </div>
+            </div>
+            <div class="reading-activities">
+                <h3>Reading Activities</h3>
+                <div class="activity-grid">
+                    <div class="activity-card" onclick="startReadingActivity('comprehension')">
+                        <h4>Reading Comprehension</h4>
+                        <p>Test your understanding of stories!</p>
+                    </div>
+                    <div class="activity-card" onclick="startReadingActivity('spelling')">
+                        <h4>Spelling Bee</h4>
+                        <p>Practice spelling common words!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Section -->
+    <section id="science" class="section">
+        <div class="container">
+            <h2><i class="fas fa-flask"></i> Science Explorer</h2>
+            <div class="science-grid">
+                <div class="science-card">
+                    <div class="science-icon">🌍</div>
+                    <h3>Earth Science</h3>
+                    <p>Learn about our amazing planet!</p>
+                    <button class="btn btn-primary" onclick="exploreScience('earth')">Explore</button>
+                </div>
+                <div class="science-card">
+                    <div class="science-icon">🔬</div>
+                    <h3>Simple Experiments</h3>
+                    <p>Fun experiments you can do at home!</p>
+                    <button class="btn btn-primary" onclick="exploreScience('experiments')">Try Now</button>
+                </div>
+                <div class="science-card">
+                    <div class="science-icon">🦕</div>
+                    <h3>Animal Kingdom</h3>
+                    <p>Discover amazing creatures!</p>
+                    <button class="btn btn-primary" onclick="exploreScience('animals')">Discover</button>
+                </div>
+                <div class="science-card">
+                    <div class="science-icon">🌱</div>
+                    <h3>Plant Life</h3>
+                    <p>Learn about growing things!</p>
+                    <button class="btn btn-primary" onclick="exploreScience('plants')">Grow</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section">
+        <div class="container">
+            <h2><i class="fas fa-landmark"></i> History Time Machine</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Ancient Egypt</div>
+                    <div class="timeline-content">
+                        <h3>Pyramids & Pharaohs</h3>
+                        <p>Learn about the amazing ancient Egyptian civilization!</p>
+                        <button class="btn btn-secondary" onclick="exploreHistory('egypt')">Travel Back</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Roman Empire</div>
+                    <div class="timeline-content">
+                        <h3>Gladiators & Emperors</h3>
+                        <p>Discover the powerful Roman Empire!</p>
+                        <button class="btn btn-secondary" onclick="exploreHistory('rome')">Travel Back</button>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Medieval Times</div>
+                    <div class="timeline-content">
+                        <h3>Knights & Castles</h3>
+                        <p>Explore the age of knights and castles!</p>
+                        <button class="btn btn-secondary" onclick="exploreHistory('medieval')">Travel Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Art Studio Section -->
+    <section id="art" class="section">
+        <div class="container">
+            <h2><i class="fas fa-palette"></i> Art Studio</h2>
+            <div class="art-tools">
+                <div class="tool-section">
+                    <h3>Digital Drawing</h3>
+                    <canvas id="artCanvas" width="600" height="400"></canvas>
+                    <div class="art-controls">
+                        <input type="color" id="colorPicker" value="#000000">
+                        <input type="range" id="brushSize" min="1" max="20" value="5">
+                        <button class="btn btn-primary" onclick="clearCanvas()">Clear</button>
+                        <button class="btn btn-secondary" onclick="saveArt()">Save Art</button>
+                        <button class="btn btn-primary" onclick="addSticker()">Add Sticker</button>
+                    </div>
+                </div>
+                <div class="coloring-pages">
+                    <h3>Coloring Pages</h3>
+                    <div class="coloring-grid">
+                        <div class="coloring-item" onclick="selectColoring('butterfly')">🦋</div>
+                        <div class="coloring-item" onclick="selectColoring('castle')">🏰</div>
+                        <div class="coloring-item" onclick="selectColoring('dragon')">🐉</div>
+                        <div class="coloring-item" onclick="selectColoring('unicorn')">🦄</div>
+                        <div class="coloring-item" onclick="selectColoring('robot')">🤖</div>
+                        <div class="coloring-item" onclick="selectColoring('space')">🚀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Master Section -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <h2><i class="fas fa-question-circle"></i> Quiz Master</h2>
+            <div class="quiz-categories">
+                <div class="quiz-category" onclick="startQuiz('general')">
+                    <h3>General Knowledge</h3>
+                    <p>Test your knowledge across all subjects!</p>
+                </div>
+                <div class="quiz-category" onclick="startQuiz('math')">
+                    <h3>Math Quiz</h3>
+                    <p>Challenge your math skills!</p>
+                </div>
+                <div class="quiz-category" onclick="startQuiz('science')">
+                    <h3>Science Quiz</h3>
+                    <p>Explore scientific facts!</p>
+                </div>
+                <div class="quiz-category" onclick="startQuiz('history')">
+                    <h3>History Quiz</h3>
+                    <p>Travel through time with questions!</p>
+                </div>
+            </div>
+            <div id="quiz-area" class="quiz-area hidden">
+                <div class="quiz-header">
+                    <h3 id="quiz-title">Quiz</h3>
+                    <div class="quiz-progress">
+                        <span id="current-question">1</span> / <span id="total-questions">10</span>
+                    </div>
+                    <button class="close-btn" onclick="closeQuiz()">✕</button>
+                </div>
+                <div id="quiz-content"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Olympiad Section -->
+    <section id="olympiad" class="section">
+        <div class="container">
+            <h2><i class="fas fa-trophy"></i> Olympiad Preparation</h2>
+            <p class="section-subtitle">Challenge yourself with advanced questions for competitions!</p>
+            
+            <div class="olympiad-categories">
+                <div class="olympiad-category" onclick="startOlympiad('math-olympiad')">
+                    <h3>🔢 Mathematics Olympiad</h3>
+                    <p>Advanced problem-solving and mathematical reasoning</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('science-olympiad')">
+                    <h3>🔬 Science Olympiad</h3>
+                    <p>Complex scientific concepts and experimental thinking</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('english-olympiad')">
+                    <h3>📚 English Olympiad</h3>
+                    <p>Advanced grammar, vocabulary, and comprehension</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('logical-olympiad')">
+                    <h3>🧩 Logical Reasoning</h3>
+                    <p>Pattern recognition and logical thinking</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('hindi-olympiad')">
+                    <h3>🇮🇳 Hindi Olympiad</h3>
+                    <p>Advanced Hindi grammar, literature, and comprehension</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('gk-olympiad')">
+                    <h3>🌍 General Knowledge Olympiad</h3>
+                    <p>Current affairs, world knowledge, and general awareness</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('computer-olympiad')">
+                    <h3>💻 Computer Olympiad</h3>
+                    <p>Computer fundamentals, programming logic, and digital literacy</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+                <div class="olympiad-category" onclick="startOlympiad('social-olympiad')">
+                    <h3>🏛️ Social Science Olympiad</h3>
+                    <p>Geography, civics, economics, and social studies</p>
+                    <div class="difficulty">Level: Advanced</div>
+                </div>
+            </div>
+            
+            <div class="olympiad-area hidden" id="olympiad-area">
+                <div class="olympiad-header">
+                    <h3 id="olympiad-title">Olympiad Title</h3>
+                    <div class="olympiad-progress">
+                        <span id="current-olympiad-question">1</span> / <span id="total-olympiad-questions">15</span>
+                        <div class="timer">⏱️ <span id="olympiad-timer">00:00</span></div>
+                    </div>
+                    <button class="close-btn" onclick="closeOlympiad()">✕</button>
+                </div>
+                <div id="olympiad-content">
+                    <!-- Olympiad content will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Homework Helper Section -->
+    <section id="homework" class="section">
+        <div class="container">
+            <h2><i class="fas fa-home"></i> Homework Helper</h2>
+            <div class="homework-tools">
+                <div class="homework-tool">
+                    <h3>Study Tips</h3>
+                    <div class="tip-card">
+                        <h4>How to Study Effectively</h4>
+                        <ul>
+                            <li>Find a quiet place to study</li>
+                            <li>Take short breaks every 30 minutes</li>
+                            <li>Use flashcards for memorization</li>
+                            <li>Practice problems regularly</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="homework-tool">
+                    <h3>Math Help</h3>
+                    <div class="help-card">
+                        <h4>Common Math Problems</h4>
+                        <button class="btn btn-primary" onclick="showMathHelp('fractions')">Fractions Help</button>
+                        <button class="btn btn-primary" onclick="showMathHelp('multiplication')">Multiplication Help</button>
+                        <button class="btn btn-primary" onclick="showMathHelp('geometry')">Geometry Help</button>
+                    </div>
+                </div>
+                <div class="homework-tool">
+                    <h3>Writing Helper</h3>
+                    <div class="writing-card">
+                        <h4>Essay Writing Tips</h4>
+                        <ul>
+                            <li>Start with an outline</li>
+                            <li>Use clear topic sentences</li>
+                            <li>Include examples and details</li>
+                            <li>End with a strong conclusion</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Dashboard -->
+    <section id="dashboard" class="section">
+        <div class="container">
+            <h2><i class="fas fa-chart-line"></i> Your Learning Dashboard</h2>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>Progress Overview</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <p>75% Complete</p>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Achievements</h3>
+                    <div class="achievements">
+                        <div class="achievement">🏆 Math Master</div>
+                        <div class="achievement">📚 Bookworm</div>
+                        <div class="achievement">🔬 Science Explorer</div>
+                        <div class="achievement">🎨 Creative Artist</div>
+                        <div class="achievement">❓ Quiz Champion</div>
+                    </div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Today's Goals</h3>
+                    <ul class="goals-list">
+                        <li>✅ Complete 3 math problems</li>
+                        <li>✅ Read one story</li>
+                        <li>⏳ Try one science experiment</li>
+                        <li>⏳ Take one quiz</li>
+                        <li>⏳ Create one artwork</li>
+                    </ul>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Learning Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" id="math-score">0</span>
+                            <span class="stat-label">Math Points</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="reading-score">0</span>
+                            <span class="stat-label">Reading Points</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="science-score">0</span>
+                            <span class="stat-label">Science Points</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 4th Grade Learning Hub. Made with ❤️ for amazing students!</p>
+            <div class="footer-links">
+                <a href="#" onclick="showAbout()">About</a>
+                <a href="#" onclick="showHelp()">Help</a>
+                <a href="#" onclick="resetProgress()">Reset Progress</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
